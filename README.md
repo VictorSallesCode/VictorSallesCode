@@ -7,7 +7,7 @@ Sou consultor negocial em IA atuando como **Prompt Engineer** tenho foco em IA. 
 
 - Estou fazendo faculdade de analise e desenvolvimento de sistemas no [ENIAC](https://www.eniac.edu.br/).
 
-- Estou também em paralelo fazendo todos os cursos que envolvem conhecimentos de IA para quando eu tiver um tempo disponível eu começar a eu mesmo criar meus aplicativos em IA, estou focando em engenharia de prompt nesse primeiro momento porque é literalmente oque eu estou fazendo no meu trabalho.
+- Estou também em paralelo fazendo todos os cursos que envolvem conhecimentos de IA para quando eu tiver um tempo disponível eu começar a eu mesmo criar meus aplicativos em IA, estou focando em engenharia de prompt nesse primeiro momento porque é literalmente oque eu estou fazendo no meu trabalho, além disso estou estudando análise de dados com Python focando em Pandas.
 
 
 - Objetivo principal me especializar em : ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
